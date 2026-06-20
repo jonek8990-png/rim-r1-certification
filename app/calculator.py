@@ -9,6 +9,4 @@ def multiply(a, b):
 
 def divide(a, b):
     # INTENTIONAL DEFECT: No check for division by zero
-    if b == 0:
-        raise ValueError('Division by zero')
     return a / b
